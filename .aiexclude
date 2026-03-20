@@ -1,0 +1,17 @@
+# Stop Gemini from indexing massive build & dependency folders
+/build/
+**/.gradle/
+**/.idea/
+**/node_modules/
+
+# Ignore generated Android files
+**/R.java
+**/BuildConfig.java
+**/generated/
+
+# Ignore binary assets that slow down the AI scanner
+**/*.png
+**/*.jpg
+**/*.webp
+**/*.pdf
+/assets/
